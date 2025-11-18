@@ -1,16 +1,17 @@
 # Travaux Pratiques Three.js
 
-Ce dépôt contient l'ensemble des travaux pratiques (TP1 à TP4) réalisés dans le cadre du cours Three.js. Chaque TP est une continuité du précédent.
+Ce dépôt contient l'ensemble des travaux pratiques (TP1 à TP4) réalisés dans le cadre de la ressource R507 – Dispositifs Interactifs. 
+Chaque TP est une continuité du précédent.
 
 ## Structure du projet
 
 Le projet utilise un système de **branches Git** pour organiser les différents TPs :
 
 - `main` : Branche principale avec la dernière version stable
-- `tp1` : Premier TP - Fondamentaux
-- `tp2` : Deuxième TP - Suite du TP1
-- `tp3` : Troisième TP - Suite du TP2
-- `tp4` : Quatrième TP - Projet final
+- `tp1` : Premiers pas avec ThreeJS
+- `tp2` : Lumières et Ambiance
+- `tp3` : Modèles 3D et Assets
+- `tp4` : Interactivité
 
 ## Navigation entre les TPs
 
@@ -70,9 +71,10 @@ npm run build
 
 ### TP1 : Premiers pas avec ThreeJS
 - Configuration de base Three.js
-- Scène, caméra, et renderer
-- Géométries et matériaux de base
-- Animation simple
+- La scène de base
+- Matériaux et couleurs
+- Animations
+- Composition finale
 
 ![Screenshot TP1](screenshots/tp1.png)
 

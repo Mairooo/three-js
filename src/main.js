@@ -31,7 +31,7 @@ window.addEventListener('resize', () => {
 // 4. Creer un cube
 const geometry = new THREE.BoxGeometry(1, 1, 1);
 const material = new THREE.MeshBasicMaterial({
-  color: 0xff6b35
+  color: 0x0077be
 });
 const cube = new THREE.Mesh(geometry, material);
 cube.position.set(-2, 1, 0);
@@ -40,7 +40,7 @@ scene.add(cube);
 // Créer une sphère 
 const sphereGeometry = new THREE.SphereGeometry(0.5, 32, 32);
 const sphereMaterial = new THREE.MeshStandardMaterial({
-  color: 0xe63946,
+  color: 0x00a8cc,
   metalness: 0.7,
   roughness: 0.3,
   transparent: true,
@@ -53,7 +53,7 @@ scene.add(sphere);
 // Créer un tore 
 const torusGeometry = new THREE.TorusGeometry(0.5, 0.2, 16, 100);
 const torusMaterial = new THREE.MeshPhongMaterial({
-  color: 0x06ffc1,
+  color: 0x264653,
   shininess: 100,
   wireframe: true
 });
@@ -64,13 +64,19 @@ scene.add(torus);
 // Créer un cône 
 const coneGeometry = new THREE.ConeGeometry(0.5, 1, 32);
 const coneMaterial = new THREE.MeshToonMaterial({
-  color: 0xf4a261
+  color: 0xffffff
 });
 const cone = new THREE.Mesh(coneGeometry, coneMaterial);
 cone.position.set(0, 0.5, -1);
 scene.add(cone);
 
-// Créer un plan (sol) 
+// Créer un plan (sol) avec texture
+const textureLoader = new THREE.TextureLoader();
+const texture = textureLoader.load('/images/cobblestone.jpg');
+texture.wrapS = THREE.RepeatWrapping;
+texture.wrapT = THREE.RepeatWrapping;
+texture.repeat.set(2, 2);
+
 const planeGeometry = new THREE.PlaneGeometry(10, 10);
 const planeMaterial = new THREE.MeshNormalMaterial({
   side: THREE.DoubleSide
@@ -79,21 +85,6 @@ const plane = new THREE.Mesh(planeGeometry, planeMaterial);
 plane.rotation.x = -Math.PI / 2;
 plane.position.set(0, -1, 0);
 scene.add(plane);
-
-// Créer un cylindre avec texture
-const textureLoader = new THREE.TextureLoader();
-const texture = textureLoader.load('/images/cobblestone.jpg');
-texture.wrapS = THREE.RepeatWrapping;
-texture.wrapT = THREE.RepeatWrapping;
-texture.repeat.set(2, 2);
-
-const cylinderGeometry = new THREE.CylinderGeometry(0.4, 0.4, 1, 32);
-const cylinderMaterial = new THREE.MeshBasicMaterial({
-  map: texture
-});
-const cylinder = new THREE.Mesh(cylinderGeometry, cylinderMaterial);
-cylinder.position.set(-2, 0, -2);
-scene.add(cylinder);
 
 // 5. Boucle d'animation
 function animate() {
