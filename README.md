@@ -1,8 +1,8 @@
 # Travaux Pratiques Three.js
 
-Ce dépôt contient l'ensemble des travaux pratiques (TP1 à TP4) réalisés dans le cadre du cours Three.js. Chaque TP est une continuité du précédent, avec une progression logique dans l'apprentissage.
+Ce dépôt contient l'ensemble des travaux pratiques (TP1 à TP4) réalisés dans le cadre du cours Three.js. Chaque TP est une continuité du précédent.
 
-## 📂 Structure du projet
+## Structure du projet
 
 Le projet utilise un système de **branches Git** pour organiser les différents TPs :
 
@@ -12,7 +12,7 @@ Le projet utilise un système de **branches Git** pour organiser les différents
 - `tp3` : Troisième TP - Suite du TP2
 - `tp4` : Quatrième TP - Projet final
 
-## 🚀 Navigation entre les TPs
+## Navigation entre les TPs
 
 ### Consulter un TP spécifique
 
@@ -39,9 +39,9 @@ git checkout main
 git branch -a
 ```
 
-## 💻 Installation et démarrage
+## Installation et démarrage
 
-### Prérequis
+**Prérequis**
 
 - Node.js (version 14 ou supérieure)
 - npm ou yarn
@@ -66,7 +66,7 @@ Le projet sera accessible à l'adresse : `http://localhost:5173` (ou le port ind
 npm run build
 ```
 
-## 📝 Contenu de chaque TP
+## Contenu de chaque TP
 
 ### TP1 : Premiers pas avec ThreeJS
 - Configuration de base Three.js
@@ -74,35 +74,35 @@ npm run build
 - Géométries et matériaux de base
 - Animation simple
 
+![Screenshot TP1](screenshots/tp1.png)
+
 ### TP2 - (À venir)
 - Description à compléter
+
+![Screenshot TP2](screenshots/tp2.png)
 
 ### TP3 - (À venir)
 - Description à compléter
 
+![Screenshot TP3](screenshots/tp3.png)
+
 ### TP4 - (À venir)
 - Description à compléter
 
-## 🛠️ Technologies utilisées
+![Screenshot TP4](screenshots/tp4.png)
+
+## Technologies utilisées
 
 - **Three.js** : Bibliothèque 3D JavaScript
 - **Vite** : Build tool et serveur de développement
 - **JavaScript/ES6+** : Langage de programmation
 
-## 📚 Ressources
+## Ressources
 
 - [Documentation Three.js](https://threejs.org/docs/)
 - [Exemples Three.js](https://threejs.org/examples/)
 - [Three.js Journey](https://threejs-journey.com/)
 
-## 👨‍💻 Auteur
-
-Mairo Frebourg
-
-## 📄 Licence
-
-Ce projet est à usage éducatif.
-
 ---
 
-**Note** : Chaque branche TP contient le code complet et fonctionnel de ce TP, incluant tous les développements des TPs précédents.
+Note : Chaque branche TP contient le code complet et fonctionnel de ce TP, incluant tous les développements des TPs précédents.
